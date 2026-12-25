@@ -1,9 +1,9 @@
 {
     "error": {
-        "smash_own": "Sahibi olan bir aracı parçalayamazsınız.",
+        "scrap_owned": "Sahibi olan bir aracı parçalayamazsınız.",
         "cannot_scrap": "Bu Araç Hurdaya Çıkamaz.",
         "not_driver": "Sen Sürücü Değilsin",
-        "demolish_vehicle": "Araç Parçalamanıza İzin Verilmiyor",
+        "scrap_vehicle": "Şu Anda Araç Parçalamanıza İzin Verilmiyor",
         "canceled": "İptal edildi"
     },
     "text": {
@@ -12,7 +12,7 @@
         "disassemble_vehicle_target": "Aracı Sök",
         "email_list": "[E] - Araç Listesi Gönder",
         "email_list_target": "Araç Listesi Gönder",
-        "demolish_vehicle": "Aracı Parçala",
+        "scrap_vehicle": "Araç Parçalanıyor",
         "email_sent": "Araç Listesini Birkaç Saniye İçinde E-posta Yoluyla Alacaksınız"
     },
     "email": {

@@ -1,9 +1,9 @@
 {
     "error": {
-        "smash_own": "Nemůžete rozbít vozidlo, které vlastníte.",
+        "scrap_owned": "Nemůžete rozebírat vozidla, která patří hráčům.",
         "cannot_scrap": "Toto vozidlo nelze rozebrat.",
         "not_driver": "Nejste řidičem",
-        "demolish_vehicle": "Nyní nemáte povoleno demolovat vozidla",
+        "scrap_vehicle": "Nyní nemáte povoleno rozebírat vozidla",
         "canceled": "Zrušeno"
     },
     "text": {
@@ -12,7 +12,7 @@
         "disassemble_vehicle_target": "Rozebrat vozidlo",
         "email_list": "[E] - Seznam vozidel na e-mail",
         "email_list_target": "Seznam vozidel na e-mail",
-        "demolish_vehicle": "Demolovat vozidlo",
+        "scrap_vehicle": "Rozebírání vozidla",
         "email_sent": "Budete dostávat seznam e-mailem za pár sekund"
     },
     "email": {

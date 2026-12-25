@@ -1,9 +1,9 @@
 {
     "error": {
-        "smash_own": "Man kann kein Fahrzeug zertrümmern, dem es gehört.",
+        "scrap_owned": "Sie können keine Fahrzeuge verschrotten, die Spielern gehören.",
         "cannot_scrap": "Dieses Fahrzeug kann nicht verschrottet werden.",
         "not_driver": "Sie sind nicht der Fahrer",
-        "demolish_vehicle": "Sie dürfen jetzt keine Fahrzeuge demolieren",
+        "scrap_vehicle": "Sie dürfen jetzt keine Fahrzeuge verschrotten",
         "canceled": "Abgebrochen"
     },
     "text": {
@@ -12,7 +12,7 @@
         "disassemble_vehicle_target": "Fahrzeug demontieren",
         "email_list": "[E] - E-Mail Fahrzeugliste",
         "email_list_target": "E-Mail Fahrzeugliste",
-        "demolish_vehicle": "Fahrzeug demolieren",
+        "scrap_vehicle": "Fahrzeug wird verschrottet",
         "email_sent": "Sie erhalten die Liste in wenigen Sekunden per E-Mail"
     },
     "email": {
